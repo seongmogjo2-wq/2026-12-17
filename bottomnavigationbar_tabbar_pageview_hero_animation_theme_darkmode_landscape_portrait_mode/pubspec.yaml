@@ -1,0 +1,11 @@
+name: bottomnavigationbar_tabbar_pageview_hero_animation_theme_darkmode_landscape_portrait_mode
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
