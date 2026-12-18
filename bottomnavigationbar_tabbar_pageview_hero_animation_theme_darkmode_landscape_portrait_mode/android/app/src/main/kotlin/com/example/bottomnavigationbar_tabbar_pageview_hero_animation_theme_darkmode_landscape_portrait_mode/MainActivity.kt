@@ -1,0 +1,5 @@
+package com.example.bottomnavigationbar_tabbar_pageview_hero_animation_theme_darkmode_landscape_portrait_mode
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
